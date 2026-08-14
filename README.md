@@ -1,17 +1,21 @@
 <div align="center">
-# 🚀 Soccer Random Unblocked
-### *High-Performance Autonomous Intelligence & Modular HTML Engine*
 
-<p align="center">
-  [![Architect](https://img.shields.io/badge/Architect-Hsini%20Mohamed-0055ff?style=for-the-badge&logo=github&logoColor=white)](https://hsini.dev)
-  [![Portfolio](https://img.shields.io/badge/Portfolio-hsini.dev-00c853?style=for-the-badge&logo=google-chrome&logoColor=white)](https://hsini.dev)
-  [![Language](https://img.shields.io/badge/Language-HTML-f59e0b?style=for-the-badge)](https://github.com/hsinidev)
-  [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
-</p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=180&section=header&text=Soccer%20Random%20Unblocked&fontSize=42&fontColor=fff&animation=fadeIn&fontAlignY=38" width="100%" style="max-width: 100%; border-radius: 12px; margin-bottom: 20px;" alt="Soccer Random Unblocked Header Banner" />
+
+  <h1>🚀 Soccer Random Unblocked</h1>
+  <p><em>High-Performance Autonomous Intelligence & Modular HTML Engine</em></p>
+
+  <p align="center">
+    <a href="https://hsini.dev"><img src="https://img.shields.io/badge/Architect-Hsini%20Mohamed-0055ff?style=for-the-badge&logo=github&logoColor=white" alt="Architect: Hsini Mohamed" /></a>
+    <a href="https://hsini.dev"><img src="https://img.shields.io/badge/Portfolio-hsini.dev-00c853?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio: hsini.dev" /></a>
+    <a href="https://github.com/hsinidev"><img src="https://img.shields.io/badge/Language-HTML-e34c26?style=for-the-badge" alt="Language: HTML" /></a>
+    <a href="https://github.com/hsinidev/soccer-random-unblocked"><img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="License: MIT" /></a>
+  </p>
 
 </div>
 
 ---
+
 ## 🌟 Executive Overview
 
 **Soccer Random Unblocked** is an enterprise-grade artificial intelligence solution engineered for low-latency reasoning, deterministic workflow automation, and high-accuracy data orchestration. Built with modern **HTML** and **HTML**, it delivers modular architecture and seamless developer ergonomics.
@@ -24,129 +28,13 @@
 - **Developer-First APIs**: Type-safe interfaces with comprehensive observability.
 
 ---
+
 ## 🏗️ Architecture & Technology Stack
 
 - **Primary Language**: `HTML`
 - **Design Pattern**: Modular Clean Architecture / Domain-Driven Design
 - **License**: MIT Open Source Attribution
 
-## 📖 Deep-Dive Technical Documentation
-
-# Soccer Random - Play Online for Free
-
-## Overview
-Play Soccer Random online for free. Unblocked and available on all devices. Experience the best Soccer Random gameplay now!
-
-### Game Details & Guide
-Soccer Random: A Comprehensive Guide
-
-
-
-Game Overview
-
-
-Soccer Random
-
-Soccer Random is a fun, browser-based game that simulates soccer matches with players on both teams. The objective is to score more goals than the opposing team by hitting the ball into their goal using your mouse or keyboard. Simple yet challenging, Soccer Random requires strategic thinking and quick reflexes to succeed.
-
-
-
-How to Play
-
-
-
-Controls:
-
-
-
-
-
-Left-click to hit the ball
-
-
-Right-click to stop the game (optional)
-
-
-Use your mouse or keyboard to control players on both teams
-
-
-
-
-
-
-Objective:
-
-
-The objective of the game is to score more goals than the opposing team. The team with the most goals at the end of the match wins.
-
-
-
-Tips and Tricks for Success
-
-
-
-Mastering the Basic Movement:
-
-
-• Move your players around the field using your mouse or keyboard
-• Learn to use the ball effectively by hitting it into space or shooting on goal
-
-
-
-Outsmarting Your Opponent:
-
-
-• Use your players' unique abilities to outmaneuver them
-• Block shots and intercept passes with quick reactions
-
-
-
-Positioning and Teamwork:
-
-
-• Communicate with your teammates to coordinate attacks or defend
-• Use the "pass" button to move players around the field quickly
-
-
-Why You Should Play It
-
-
-Soccer Random is a great game for:
-
-
-
-
-Strategic thinking and problem-solving skills
-
-
-Quick reflexes and reaction time
-
-
-Teamwork and communication
-
-
-
-
-
-Soccer Random can be played at any skill level, from casual to competitive. It's also a great way to relax and have fun during downtime.
-
-## Technical Specifications
-- **Technology**: Construct
-- **Compatible Browsers**: Chrome, Firefox, Safari, Edge
-- **Architecture**: Client-side execution (HTML5/JavaScript)
-
-## About the Project
-This game is part of a curated collection of high-performance web games maintained by **HSINI MOHAMED**. The project focuses on providing unblocked, fast-loading, and responsive gaming experiences to users worldwide.
-
-**HSINI MOHAMED**
-- **Email**: [hsini.web@gmail.com](mailto:hsini.web@gmail.com)
-- **Website**: [https://unlockedgames.io](https://unlockedgames.io)
-- **Portfolio**: [Explore more games](https://unlockedgames.io)
-
----
-© 2024 **HSINI MOHAMED**. All games are hosted and maintained for educational and entertainment purposes.
-
----
 ## 🚀 Quick Start & Installation
 
 ### 1. Clone the Repository
